@@ -1,0 +1,21 @@
+# پایان خط فایل‌های متنی LF باشد تا تنظیم autocrlf در ویندوز باعث
+# تغییر ناخواسته پایان خط فایل‌ها نشود.
+* text=auto eol=lf
+
+# فایل‌های دودویی به یکسان‌سازی پایان خط یا مقایسه متنی نیاز ندارند.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary
+
+# پوشه examples/ از دسته مستندات GitHub Linguist خارج شود تا کد نمونه‌ها
+# در آمار زبان مخزن محاسبه شود.
+examples/** linguist-documentation=false
